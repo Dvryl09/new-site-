@@ -4,7 +4,7 @@ import os
 from datetime import datetime, timedelta, timezone
 import requests
 
-API_KEY = os.environ.get("APISPORTS_KEY", "VOTRE_CLE_API_ICI")
+API_KEY = os.environ.get("APISPORTS_KEY", "a49986c5a0442600a0e0d88f6fbcfca0")
 DB_FILE = "database.json"
 HEADERS = {"x-apisports-key": API_KEY}
 
